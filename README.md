@@ -95,10 +95,6 @@ Version 1.1 is a rebuild of the front end and a set of corrections to the physic
 
 ![Surrogate model](docs/images/surrogate-model.png)
 
-The layout adapts to narrow screens:
-
-<img src="docs/images/phone-layout.png" alt="RocketSim on a phone" width="300">
-
 ## Quick start
 
 Requirements: Python 3.10 or newer, and a browser with WebGL 2 for the 3D view. The analysis tabs work without WebGL.
