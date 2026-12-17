@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RocketSim: engine, ascent and orbital analysis</title>
+<link rel="preload" href="fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.min.js", "three/addons/": "./vendor/addons/" } }
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 2h6v5l-1.2 3.2c2.6 1.6 4.2 5 4.2 12H6c0-7 1.6-10.400 4.200-12L9 7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+    <span class="name">RocketSim</span>
+    <span class="tag">Engine, ascent and orbital analysis</span>
+  </div>
+  <nav role="tablist" aria-label="Analysis">
+    <button class="tab" role="tab" data-tab="engine" aria-selected="true">Engine</button>
+    <button class="tab" role="tab" data-tab="ascent" aria-selected="false">Ascent</button>
+    <button class="tab" role="tab" data-tab="orbit" aria-selected="false">Launch windows</button>
+    <button class="tab" role="tab" data-tab="parts" aria-selected="false">Spare parts</button>
+    <button class="tab" role="tab" data-tab="ml" aria-selected="false">Surrogate model</button>
+  </nav>
+  <div id="status" class="status" role="status"><i class="dot"></i><span>Connecting</span></div>
+</header>
+
+<main>
+  <aside class="controls" id="controls" aria-label="Parameters"></aside>
+
+  <section class="stage mode-engine" id="stage">
+    <div class="viewport" id="viewport">
+      <div class="viewport-fallback" id="fallback" hidden></div>
+      <div class="toolbar" id="toolbar" role="toolbar" aria-label="3D view options">
+        <button type="button" data-opt="section" aria-pressed="false" title="Cut the engine open along its axis">Section view</button>
+        <button type="button" data-opt="labels" aria-pressed="true" title="Show component callouts">Callouts</button>
+        <button type="button" data-opt="gimbal" aria-pressed="false" title="Sweep the engine through its gimbal range">Gimbal sweep</button>
+        <button type="button" data-opt="rotate" aria-pressed="false" title="Slowly orbit the camera">Auto-rotate</button>
+        <button type="button" data-action="reset" title="Frame the whole engine again">Reset view</button>
+      </div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+    <div class="results" id="results" tabindex="-1"></div>
+  </section>
+</main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
