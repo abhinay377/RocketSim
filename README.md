@@ -157,7 +157,6 @@ rocketsim/
 - [CHANGELOG.md](CHANGELOG.md) lists what changed in 1.1, including the corrections and their before and after values.
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) explains the data flow, the geometry and plume models, and how the interface stays responsive.
 - [docs/API.md](docs/API.md) documents every endpoint with request and response examples.
-- [tools/record_demo.py](tools/record_demo.py) regenerates the demo video from the running application.
 
 ## Technology
 
