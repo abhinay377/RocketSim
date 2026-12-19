@@ -147,8 +147,6 @@ rocketsim/
     API.md              endpoint reference with real examples
     demo.mp4, demo.gif  the demo video
     images/             screenshots
-  tools/
-    record_demo.py      regenerates the demo video
   CHANGELOG.md
 ```
 
